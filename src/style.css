@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  padding: 0px;
+  background-color: white;
+}
+
+header{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+}
+ header input {
+  padding: 5px;
+  margin-left: 30px;
+  width: 40%;
+  border-radius: 8px;
+  height: auto;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: text;
+ }
+
+ header button {
+  padding: 5px 10px;
+  background-color:black;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+ }
+
+ header button:hover{
+  transform: scale(1.01);
+ }
+
+main{
+  padding-top: 60px;
+}
+#photo_container {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 10px;
+  justify-content: center;
+}
+
+#photo_container img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  margin: 10px;
+  transition: transform 0.3s ease;
+}
+
+#photo_container img:hover{
+  transform: scale(1.05);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 5px;
+}
+
+footer button {
+  background-color: aliceblue;
+  font-size: larger;
+  border-radius: 5%;
+  padding: 5px 30px;
+  cursor: pointer;
+}
